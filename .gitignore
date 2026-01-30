@@ -1,0 +1,14 @@
+# IDEs
+.vscode/
+.idea/
+.history/
+.qodo/
+
+# OS specific
+Thumbs.db
+.DS_Store
+
+# Temporary / Build
+*.tmp
+*.log
+node_modules/
